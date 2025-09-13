@@ -7,5 +7,22 @@ This project leverages **Power BI** to analyse hotel booking data, uncover patte
 Our client, a prominent hotel chain, is struggling with: 
 - Inefficient booking management  
 - Challenges in maximising revenue  
-- Limited visibility into guest behaviour and preferences  
+- Limited visibility into guest behaviour and preferences
+ - They partnered with **Datafied Technologies** to unlock insights into:
+ - Booking trends
+ - Guest demographics
+ - Operational efficiencies
+The ultimate goal: **boost customer satisfaction while optimising revenue**.
+
+## Project Objectives
+As a junior data analyst at Datafied Technologies, the tasks include: 
+-  Identify booking patterns and trends
+-  Analyse guest demographics and preferences
+ Develop actionable insights to:
+- Improve operational efficiency
+- Optimise hotel revenue
+- Enhance customer experience
+- 
+## Dataset Information
+
 
